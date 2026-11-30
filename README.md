@@ -1,8 +1,8 @@
 # Rubik's Cube Solver — rubiks-cube-solver-01-run-20261129
 
-![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)
-![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/stevencau55552-svg/rubiks-cube-solver-01-run-20261129-anspeldam/rank.svg)
-![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/stevencau55552-svg/rubiks-cube-solver-01-run-20261129-anspeldam/reward.svg)
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/stevencau55552-svg/rubiks-cube-solver-01-run-20261129-anspeldam/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/stevencau55552-svg/rubiks-cube-solver-01-run-20261129-anspeldam/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-20261129)
 
 Entry for the make.fun bounty **Build the best Rubik's Cube solver, 29 November 2026**
 (`rubiks-cube-solver-01-run-20261129`), account @anspeldam.
